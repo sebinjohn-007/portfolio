@@ -40,16 +40,17 @@
           <li><a href="#about" class="nav-link">About</a></li>
           <li><a href="#skills" class="nav-link">Skills</a></li>
           <li><a href="#projects" class="nav-link">Projects</a></li>
-          <li><a href="#journey" class="nav-link">Journey</a></li>
-          <li><a href="#contact" class="nav-link nav-cta">Let's Talk</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#certifications" class="nav-link">Certifications</a></li>
+          <li><a href="#contact" class="nav-link nav-cta">Contact</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
   <main id="main-content">
-    <!-- 1. HERO SECTION -->
-    <section class="hero section" aria-labelledby="hero-heading">
+    <!-- 1. HOME / HERO SECTION -->
+    <section class="hero section" id="home" aria-labelledby="hero-heading">
       <div class="container hero-grid">
         <div class="hero-content">
           <p class="eyebrow">
@@ -62,7 +63,8 @@
           </h1>
 
           <p class="hero-subtitle">
-            Computer Science Student | Developer | Creative Thinker.
+            Computer Science Student &middot;
+            <span class="animated-role" id="animated-role" aria-live="polite">Developer &amp; Creative Thinker</span>
           </p>
 
           <p class="hero-intro">
@@ -211,11 +213,11 @@
           <article class="skill-card accent-green reveal" data-category="languages">
             <div class="skill-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M16 18l6-6-6-6M8 6l-6 6 6 6" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M16 8a6 6 0 100 8" stroke-linecap="round"/>
               </svg>
             </div>
-            <h3>JavaScript (ES6+)</h3>
-            <p>DOM architecture, async workflows, accessible state management, and modular vanilla JS.</p>
+            <h3>C Programming</h3>
+            <p>Pointers, memory management, data structures, and foundational systems programming.</p>
             <span class="skill-tag">Languages</span>
           </article>
 
@@ -226,8 +228,20 @@
                 <path d="M8 10h8M8 14h5" stroke-linecap="round"/>
               </svg>
             </div>
-            <h3>Python &amp; Java</h3>
-            <p>Data structures, algorithms, object-oriented design, and automation scripting.</p>
+            <h3>Python</h3>
+            <p>Algorithmic problem solving, automation scripts, data handling, and backend logic.</p>
+            <span class="skill-tag">Languages</span>
+          </article>
+
+          <article class="skill-card accent-yellow reveal" data-category="languages">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M8 17h8M9 12h6M10 7h4" stroke-linecap="round"/>
+                <rect x="4" y="4" width="16" height="16" rx="4"/>
+              </svg>
+            </div>
+            <h3>Java</h3>
+            <p>Object-oriented design, collections, exception handling, and structured software architecture.</p>
             <span class="skill-tag">Languages</span>
           </article>
 
@@ -238,8 +252,8 @@
                 <path d="M4 9h16M9 9v10" stroke-linecap="round"/>
               </svg>
             </div>
-            <h3>HTML5 &amp; Semantic A11y</h3>
-            <p>WCAG-conscious markup, landmarks, ARIA patterns, and native form validation.</p>
+            <h3>HTML5</h3>
+            <p>Semantic document structure, WCAG accessibility, landmarks, and native form validation.</p>
             <span class="skill-tag">Frontend</span>
           </article>
 
@@ -250,23 +264,34 @@
                 <path d="M12 3a9 9 0 019 9H12V3z"/>
               </svg>
             </div>
-            <h3>Modern CSS3</h3>
-            <p>CSS Grid, Flexbox, custom properties, fluid typography, and GPU-friendly motion.</p>
+            <h3>CSS3</h3>
+            <p>CSS Grid, Flexbox, custom properties, fluid typography, and smooth compositor motion.</p>
             <span class="skill-tag">Frontend</span>
           </article>
 
-          <article class="skill-card accent-yellow reveal" data-category="tools">
+          <article class="skill-card accent-green reveal" data-category="frontend">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M16 18l6-6-6-6M8 6l-6 6 6 6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3>JavaScript (ES6+)</h3>
+            <p>DOM manipulation, interactive UI states, IntersectionObserver, and clean vanilla JS.</p>
+            <span class="skill-tag">Frontend</span>
+          </article>
+
+          <article class="skill-card accent-orange reveal" data-category="tools">
             <div class="skill-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                 <path d="M6 3v12M18 9a3 3 0 100-6 3 3 0 000 6zM6 21a3 3 0 100-6 3 3 0 000 6zM18 9a9 9 0 01-9 9" stroke-linecap="round" stroke-linejoin="round"/>
               </svg>
             </div>
-            <h3>Git, SQL &amp; APIs</h3>
-            <p>Version control workflows, relational modeling, RESTful design, and testing.</p>
+            <h3>Developer Tools</h3>
+            <p>Git &amp; GitHub workflows, VS Code, SQL fundamentals, Chrome DevTools, and Figma prototyping.</p>
             <span class="skill-tag">Backend &amp; Tools</span>
           </article>
 
-          <article class="skill-card accent-green reveal" data-category="design">
+          <article class="skill-card accent-lavender reveal" data-category="design">
             <div class="skill-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                 <path d="M12 19l7-7 3 3-7 7-3-3z"/>
@@ -274,8 +299,8 @@
                 <circle cx="9.5" cy="9.5" r="1.5"/>
               </svg>
             </div>
-            <h3>UI/UX &amp; Prototyping</h3>
-            <p>Editorial layout systems, colour theory, wireframing, and interactive Figma prototypes.</p>
+            <h3>UI/UX &amp; Editorial Craft</h3>
+            <p>Visual hierarchy, colour systems, responsive layouts, and human-centered design.</p>
             <span class="skill-tag">Design</span>
           </article>
         </div>
@@ -405,14 +430,14 @@
       </div>
     </section>
 
-    <!-- 5. EDUCATION & ACHIEVEMENTS TIMELINE -->
-    <section class="journey section" id="journey" aria-labelledby="journey-heading">
+    <!-- 5. EDUCATION TIMELINE -->
+    <section class="journey section" id="education" aria-labelledby="education-heading">
       <div class="container journey-layout">
         <div class="journey-intro">
-          <span class="section-index">04 / EDUCATION &amp; MILESTONES</span>
-          <h2 id="journey-heading" class="section-title">Learning, Building &amp; Milestones</h2>
+          <span class="section-index">04 / EDUCATION</span>
+          <h2 id="education-heading" class="section-title">Academic Timeline</h2>
           <p class="journey-lead">
-            A snapshot of my academic foundation, technical leadership, and creative milestones along the way.
+            A foundation built on computer science fundamentals, collaborative engineering, and continuous curiosity.
           </p>
         </div>
 
@@ -421,50 +446,82 @@
             <span class="timeline-marker marker-green" aria-hidden="true"></span>
             <div class="timeline-content">
               <span class="timeline-date">2023 — Present</span>
-              <h3>B.S. in Computer Science</h3>
+              <h3>Bachelor's in Computer Science</h3>
               <p class="timeline-org">University / Institute of Technology</p>
-              <p>Focusing on software engineering, human-computer interaction, databases, and algorithms. Active member of the Campus Developer &amp; Design Collective.</p>
+              <p>Focusing on data structures, algorithms, software engineering, database systems, and human-computer interaction.</p>
             </div>
           </li>
 
           <li class="timeline-item reveal">
             <span class="timeline-marker marker-orange" aria-hidden="true"></span>
             <div class="timeline-content">
-              <span class="timeline-date">2025</span>
-              <h3>1st Place — Campus HealthTech Hackathon</h3>
-              <p class="timeline-org">Annual Innovation Sprint</p>
-              <p>Led UI/UX and frontend engineering for HealthSphere, winning Best Overall Product Design among 40+ student teams.</p>
+              <span class="timeline-date">2021 — 2023</span>
+              <h3>Higher Secondary Education (Computer Science)</h3>
+              <p class="timeline-org">Senior Secondary School</p>
+              <p>Completed with distinction in Mathematics, Physics, and Computer Science; built early web and C/Python mini-projects.</p>
             </div>
           </li>
 
           <li class="timeline-item reveal">
             <span class="timeline-marker marker-lavender" aria-hidden="true"></span>
             <div class="timeline-content">
-              <span class="timeline-date">2024 — 2025</span>
-              <h3>Frontend &amp; Design Lead</h3>
-              <p class="timeline-org">Student Open-Source Lab</p>
-              <p>Mentored freshmen in semantic HTML, CSS Grid, and Git workflows while shipping accessible web tools for student organizations.</p>
-            </div>
-          </li>
-
-          <li class="timeline-item reveal">
-            <span class="timeline-marker marker-yellow" aria-hidden="true"></span>
-            <div class="timeline-content">
-              <span class="timeline-date">2024</span>
-              <h3>Dean's List &amp; Merit Scholarship</h3>
-              <p class="timeline-org">School of Computing</p>
-              <p>Recognized for academic excellence and contributions to interdisciplinary software and design projects.</p>
+              <span class="timeline-date">2021</span>
+              <h3>High School Diploma</h3>
+              <p class="timeline-org">Secondary School</p>
+              <p>Graduated with academic honours and active participation in science exhibitions and coding clubs.</p>
             </div>
           </li>
         </ol>
       </div>
     </section>
 
-    <!-- 6. CONTACT SECTION (Contrasting Deep Forest Green) -->
+    <!-- 6. CERTIFICATIONS & ACHIEVEMENTS -->
+    <section class="certifications section section-yellow" id="certifications" aria-labelledby="certifications-heading">
+      <div class="container">
+        <div class="section-header-editorial">
+          <span class="section-index">05 / CERTIFICATIONS &amp; ACHIEVEMENTS</span>
+          <h2 id="certifications-heading" class="editorial-headline">
+            Courses, credentials &amp; <em>milestones</em>.
+          </h2>
+        </div>
+
+        <div class="certs-grid">
+          <article class="cert-card cert-ivory reveal">
+            <span class="cert-year">2025</span>
+            <h3>1st Place — Campus HealthTech Hackathon</h3>
+            <p class="cert-issuer">Annual Innovation Sprint</p>
+            <p>Led UI/UX and frontend development for HealthSphere, winning Best Overall Product Design among 40+ teams.</p>
+          </article>
+
+          <article class="cert-card cert-lavender reveal">
+            <span class="cert-year">2025</span>
+            <h3>Responsive Web Design &amp; Accessibility</h3>
+            <p class="cert-issuer">Verified Course Certificate</p>
+            <p>Completed hands-on modules in semantic HTML5, CSS Grid, Flexbox, and WCAG-compliant interface patterns.</p>
+          </article>
+
+          <article class="cert-card cert-coral reveal">
+            <span class="cert-year">2024</span>
+            <h3>Python &amp; Data Structures Specialization</h3>
+            <p class="cert-issuer">Computer Science Track</p>
+            <p>Mastered algorithmic problem solving, object-oriented programming, and clean software modularization.</p>
+          </article>
+
+          <article class="cert-card cert-green reveal">
+            <span class="cert-year">2024</span>
+            <h3>Dean's List &amp; Student Tech Lead</h3>
+            <p class="cert-issuer">School of Computing</p>
+            <p>Recognized for academic excellence while mentoring peers in Git workflows, JavaScript, and UI prototyping.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. CONTACT SECTION (Contrasting Deep Forest Green) -->
     <section class="contact section section-forest" id="contact" aria-labelledby="contact-heading">
       <div class="container contact-grid">
         <div class="contact-info">
-          <span class="section-index index-light">05 / GET IN TOUCH</span>
+          <span class="section-index index-light">06 / GET IN TOUCH</span>
           <h2 id="contact-heading" class="contact-title">
             Let's create something <em>memorable</em> together.
           </h2>
@@ -593,6 +650,11 @@
       </div>
     </div>
   </dialog>
+
+  <!-- Floating Back-to-Top Button -->
+  <button type="button" class="floating-top-btn" id="floating-top-btn" aria-label="Back to top" hidden>
+    &uarr;
+  </button>
 
   <script src="script.js" defer></script>
 </body>

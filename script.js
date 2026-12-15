@@ -279,7 +279,49 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   /* ========================================================================
-     8. Footer Year
+     8. Animated Hero Role Text (Respects reduced motion)
+     ======================================================================== */
+  const animatedRole = document.getElementById('animated-role');
+  const roles = [
+    'Developer & Creative Thinker',
+    'Frontend & UI Craftsperson',
+    'Problem Solver in C, Python & Java'
+  ];
+
+  if (animatedRole && !prefersReducedMotion) {
+    let roleIndex = 0;
+    setInterval(() => {
+      animatedRole.classList.add('is-switching');
+      setTimeout(() => {
+        roleIndex = (roleIndex + 1) % roles.length;
+        animatedRole.textContent = roles[roleIndex];
+        animatedRole.classList.remove('is-switching');
+      }, 280);
+    }, 3400);
+  }
+
+  /* ========================================================================
+     9. Floating Back-to-Top Button
+     ======================================================================== */
+  const floatingTopBtn = document.getElementById('floating-top-btn');
+  if (floatingTopBtn) {
+    const toggleTopBtn = () => {
+      floatingTopBtn.hidden = window.scrollY < 420;
+    };
+
+    window.addEventListener('scroll', toggleTopBtn, { passive: true });
+    toggleTopBtn();
+
+    floatingTopBtn.addEventListener('click', () => {
+      window.scrollTo({
+        top: 0,
+        behavior: prefersReducedMotion ? 'auto' : 'smooth'
+      });
+    });
+  }
+
+  /* ========================================================================
+     10. Footer Year
      ======================================================================== */
   const yearEl = document.getElementById('year');
   if (yearEl) {
