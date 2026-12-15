@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of Sebin John, a 21-year-old Computer Science Student, Developer, and Creative Thinker.">
+  <title>Sebin John — Developer &amp; Creative Thinker</title>
+
+  <!-- Editorial & Modern Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Site Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Home">
+        <span class="brand-mark" aria-hidden="true">SJ</span>
+        <span class="brand-name">Sebin John</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#journey" class="nav-link">Journey</a></li>
+          <li><a href="#contact" class="nav-link nav-cta">Let's Talk</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 1. HERO SECTION -->
+    <section class="hero section" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Available for Internships &amp; Creative Collaborations
+          </p>
+
+          <h1 id="hero-heading" class="hero-title">
+            Hey, I'm <span class="hero-name-accent">Sebin John</span>.
+          </h1>
+
+          <p class="hero-subtitle">
+            Computer Science Student | Developer | Creative Thinker.
+          </p>
+
+          <p class="hero-intro">
+            I design and engineer thoughtful web experiences where clean software architecture meets warm, human-centered visual storytelling.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              View My Work
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a href="assets/cv.html" target="_blank" rel="noopener" class="btn btn-secondary">
+              Download CV
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+
+          <div class="hero-socials" aria-label="Social media links">
+            <a href="https://github.com/" target="_blank" rel="noopener" class="social-pill" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+              </svg>
+              <span>GitHub</span>
+            </a>
+            <a href="https://linkedin.com/" target="_blank" rel="noopener" class="social-pill" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h14m-.5 15.5v-5.3a3.26 3.26 0 00-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 011.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 001.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 00-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+            <a href="https://dribbble.com/" target="_blank" rel="noopener" class="social-pill" aria-label="Dribbble">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="12" cy="12" r="9"/>
+                <path d="M3.6 9h16.8M3.6 15h16.8M11.5 3a17 17 0 000 18M12.5 3a17 17 0 010 18"/>
+              </svg>
+              <span>Dribbble</span>
+            </a>
+            <a href="mailto:hello@example.com" class="social-pill" aria-label="Email">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="3" y="5" width="18" height="14" rx="2"/>
+                <path d="M3 7l9 6 9-6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span>Email</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <!-- Colourful geometric shapes around the portrait -->
+          <div class="shape-blob shape-yellow" aria-hidden="true"></div>
+          <div class="shape-blob shape-coral" aria-hidden="true"></div>
+          <div class="shape-blob shape-lavender" aria-hidden="true"></div>
+          <div class="shape-dots" aria-hidden="true"></div>
+
+          <figure class="portrait-frame">
+            <img
+              src="assets/portrait.jpg"
+              alt="Portrait of Sebin John, 21-year-old Computer Science student and creative developer"
+              width="520"
+              height="620"
+              fetchpriority="high"
+            >
+          </figure>
+
+          <div class="hero-floating-tag">
+            <span class="tag-badge">CS &amp; Design</span>
+            <span class="tag-text">Building thoughtful software</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT SECTION (Editorial Magazine Layout on Soft Lavender Tint) -->
+    <section class="about section section-lavender" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header-editorial">
+          <span class="section-index">01 / ABOUT ME</span>
+          <h2 id="about-heading" class="editorial-headline">
+            Engineering with <em>curiosity</em>, designing with <em>intention</em>.
+          </h2>
+        </div>
+
+        <div class="about-editorial-grid">
+          <div class="about-story">
+            <p class="about-lead">
+              I'm Sebin John, a 21-year-old Computer Science undergraduate who believes great software should feel as good to use as it is reliable under the hood.
+            </p>
+            <p class="about-body">
+              Whether I'm architecting a full-stack web application, refining micro-interactions in CSS, or sketching out user flows on paper, I love turning complex problems into calm, colourful, and intuitive digital products.
+            </p>
+            <p class="about-body">
+              Outside of coursework and side projects, you'll find me exploring editorial typography, experimenting with creative coding, and mentoring peers in campus developer communities.
+            </p>
+
+            <div class="about-quote-box">
+              <p>"Good code is structured logic; great product craft is empathy made visible."</p>
+            </div>
+          </div>
+
+          <div class="about-cards-column">
+            <article class="info-card card-yellow reveal">
+              <span class="info-card-label">Interests</span>
+              <h3>Creative Web &amp; Intelligent Systems</h3>
+              <p>Design systems, accessible front-end architecture, interactive data visualization, and practical AI assistants.</p>
+            </article>
+
+            <article class="info-card card-coral reveal">
+              <span class="info-card-label">Career Goals</span>
+              <h3>Product-Minded Software Engineer</h3>
+              <p>Joining a collaborative engineering team where I can ship high-craft user interfaces and scalable web services.</p>
+            </article>
+
+            <article class="info-card card-green reveal">
+              <span class="info-card-label">Currently Exploring</span>
+              <h3>Motion, A11y &amp; Edge Performance</h3>
+              <p>Modern CSS capabilities, zero-dependency vanilla JS patterns, and resilient full-stack architectures.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SKILLS SECTION -->
+    <section class="skills section" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header-split">
+          <div>
+            <span class="section-index">02 / CAPABILITIES</span>
+            <h2 id="skills-heading" class="section-title">Toolkit &amp; Technical Skills</h2>
+          </div>
+
+          <div class="skill-filters" role="group" aria-label="Filter skills by category">
+            <button type="button" class="filter-pill is-active" data-filter="all">All</button>
+            <button type="button" class="filter-pill" data-filter="languages">Languages</button>
+            <button type="button" class="filter-pill" data-filter="frontend">Frontend</button>
+            <button type="button" class="filter-pill" data-filter="tools">Backend &amp; Tools</button>
+            <button type="button" class="filter-pill" data-filter="design">Design</button>
+          </div>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card accent-green reveal" data-category="languages">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M16 18l6-6-6-6M8 6l-6 6 6 6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3>JavaScript (ES6+)</h3>
+            <p>DOM architecture, async workflows, accessible state management, and modular vanilla JS.</p>
+            <span class="skill-tag">Languages</span>
+          </article>
+
+          <article class="skill-card accent-orange reveal" data-category="languages">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="3" width="18" height="18" rx="3"/>
+                <path d="M8 10h8M8 14h5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>Python &amp; Java</h3>
+            <p>Data structures, algorithms, object-oriented design, and automation scripting.</p>
+            <span class="skill-tag">Languages</span>
+          </article>
+
+          <article class="skill-card accent-coral reveal" data-category="frontend">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 5h16v14H4z"/>
+                <path d="M4 9h16M9 9v10" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>HTML5 &amp; Semantic A11y</h3>
+            <p>WCAG-conscious markup, landmarks, ARIA patterns, and native form validation.</p>
+            <span class="skill-tag">Frontend</span>
+          </article>
+
+          <article class="skill-card accent-lavender reveal" data-category="frontend">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="9"/>
+                <path d="M12 3a9 9 0 019 9H12V3z"/>
+              </svg>
+            </div>
+            <h3>Modern CSS3</h3>
+            <p>CSS Grid, Flexbox, custom properties, fluid typography, and GPU-friendly motion.</p>
+            <span class="skill-tag">Frontend</span>
+          </article>
+
+          <article class="skill-card accent-yellow reveal" data-category="tools">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M6 3v12M18 9a3 3 0 100-6 3 3 0 000 6zM6 21a3 3 0 100-6 3 3 0 000 6zM18 9a9 9 0 01-9 9" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3>Git, SQL &amp; APIs</h3>
+            <p>Version control workflows, relational modeling, RESTful design, and testing.</p>
+            <span class="skill-tag">Backend &amp; Tools</span>
+          </article>
+
+          <article class="skill-card accent-green reveal" data-category="design">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 19l7-7 3 3-7 7-3-3z"/>
+                <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/>
+                <circle cx="9.5" cy="9.5" r="1.5"/>
+              </svg>
+            </div>
+            <h3>UI/UX &amp; Prototyping</h3>
+            <p>Editorial layout systems, colour theory, wireframing, and interactive Figma prototypes.</p>
+            <span class="skill-tag">Design</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. PROJECTS SECTION (Asymmetric Gallery on Pastel Yellow / Warm Cream) -->
+    <section class="projects section section-warm" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header-editorial">
+          <span class="section-index">03 / SELECTED WORK</span>
+          <h2 id="projects-heading" class="editorial-headline">
+            Projects built with <em>purpose</em> &amp; personality.
+          </h2>
+        </div>
+
+        <div class="projects-bento">
+          <!-- Project 1: Featured Wide -->
+          <article class="project-card project-featured project-healthsphere reveal">
+            <div class="project-media">
+              <img
+                src="assets/project-healthsphere.jpg"
+                alt="HealthSphere health and fitness tracking web application preview"
+                loading="lazy"
+                width="800"
+                height="520"
+              >
+              <span class="project-badge">Featured Project</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-year">2026</span>
+                <span class="project-role">Full-Stack &amp; UI Design</span>
+              </div>
+              <h3 class="project-title">HealthSphere</h3>
+              <p class="project-desc">
+                A holistic health and fitness tracking platform featuring daily activity rings, heart-rate trend visualizations, hydration logs, and personalized nutrition insights in a calm, motivating interface.
+              </p>
+              <ul class="tech-list" aria-label="Technologies used">
+                <li>HTML5</li>
+                <li>CSS3 Grid</li>
+                <li>Vanilla JS</li>
+                <li>Data Visualization</li>
+              </ul>
+              <div class="project-links">
+                <button type="button" class="btn-text project-modal-trigger" data-project="healthsphere">
+                  Case Study &rarr;
+                </button>
+                <a href="https://github.com/" target="_blank" rel="noopener" class="btn-link">Source Code</a>
+                <a href="#projects" class="btn-link">Live Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Tall Asymmetric -->
+          <article class="project-card project-vehicle reveal">
+            <div class="project-media">
+              <img
+                src="assets/project-vehicle.jpg"
+                alt="Smart Vehicle Care Assistant interface preview"
+                loading="lazy"
+                width="640"
+                height="480"
+              >
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-year">2025</span>
+                <span class="project-role">Product &amp; Logic</span>
+              </div>
+              <h3 class="project-title">Smart Vehicle Care Assistant</h3>
+              <p class="project-desc">
+                An intelligent vehicle maintenance companion that tracks service intervals, monitors battery and fuel health, and surfaces proactive diagnostic reminders before minor issues become costly repairs.
+              </p>
+              <ul class="tech-list" aria-label="Technologies used">
+                <li>JavaScript</li>
+                <li>Python</li>
+                <li>Predictive Alerts</li>
+                <li>Responsive UI</li>
+              </ul>
+              <div class="project-links">
+                <button type="button" class="btn-text project-modal-trigger" data-project="vehicle">
+                  Case Study &rarr;
+                </button>
+                <a href="https://github.com/" target="_blank" rel="noopener" class="btn-link">Source Code</a>
+                <a href="#projects" class="btn-link">Live Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: Editorial Lavender -->
+          <article class="project-card project-portfolio reveal">
+            <div class="project-media">
+              <img
+                src="assets/project-portfolio.jpg"
+                alt="Personal Portfolio Website editorial design preview"
+                loading="lazy"
+                width="640"
+                height="480"
+              >
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-year">2026</span>
+                <span class="project-role">Brand &amp; Frontend</span>
+              </div>
+              <h3 class="project-title">Personal Portfolio Website</h3>
+              <p class="project-desc">
+                A bespoke editorial portfolio crafted with zero frameworks—pairing warm ivory surfaces, expressive serif typography, asymmetric grids, and accessible vanilla JavaScript micro-interactions.
+              </p>
+              <ul class="tech-list" aria-label="Technologies used">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>Vanilla JS</li>
+                <li>WCAG A11y</li>
+              </ul>
+              <div class="project-links">
+                <button type="button" class="btn-text project-modal-trigger" data-project="portfolio">
+                  Case Study &rarr;
+                </button>
+                <a href="https://github.com/" target="_blank" rel="noopener" class="btn-link">Source Code</a>
+                <a href="#top" class="btn-link">You're Here</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. EDUCATION & ACHIEVEMENTS TIMELINE -->
+    <section class="journey section" id="journey" aria-labelledby="journey-heading">
+      <div class="container journey-layout">
+        <div class="journey-intro">
+          <span class="section-index">04 / EDUCATION &amp; MILESTONES</span>
+          <h2 id="journey-heading" class="section-title">Learning, Building &amp; Milestones</h2>
+          <p class="journey-lead">
+            A snapshot of my academic foundation, technical leadership, and creative milestones along the way.
+          </p>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <span class="timeline-marker marker-green" aria-hidden="true"></span>
+            <div class="timeline-content">
+              <span class="timeline-date">2023 — Present</span>
+              <h3>B.S. in Computer Science</h3>
+              <p class="timeline-org">University / Institute of Technology</p>
+              <p>Focusing on software engineering, human-computer interaction, databases, and algorithms. Active member of the Campus Developer &amp; Design Collective.</p>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal">
+            <span class="timeline-marker marker-orange" aria-hidden="true"></span>
+            <div class="timeline-content">
+              <span class="timeline-date">2025</span>
+              <h3>1st Place — Campus HealthTech Hackathon</h3>
+              <p class="timeline-org">Annual Innovation Sprint</p>
+              <p>Led UI/UX and frontend engineering for HealthSphere, winning Best Overall Product Design among 40+ student teams.</p>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal">
+            <span class="timeline-marker marker-lavender" aria-hidden="true"></span>
+            <div class="timeline-content">
+              <span class="timeline-date">2024 — 2025</span>
+              <h3>Frontend &amp; Design Lead</h3>
+              <p class="timeline-org">Student Open-Source Lab</p>
+              <p>Mentored freshmen in semantic HTML, CSS Grid, and Git workflows while shipping accessible web tools for student organizations.</p>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal">
+            <span class="timeline-marker marker-yellow" aria-hidden="true"></span>
+            <div class="timeline-content">
+              <span class="timeline-date">2024</span>
+              <h3>Dean's List &amp; Merit Scholarship</h3>
+              <p class="timeline-org">School of Computing</p>
+              <p>Recognized for academic excellence and contributions to interdisciplinary software and design projects.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 6. CONTACT SECTION (Contrasting Deep Forest Green) -->
+    <section class="contact section section-forest" id="contact" aria-labelledby="contact-heading">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <span class="section-index index-light">05 / GET IN TOUCH</span>
+          <h2 id="contact-heading" class="contact-title">
+            Let's create something <em>memorable</em> together.
+          </h2>
+          <p class="contact-copy">
+            Have a project idea, internship opportunity, or just want to chat about code and design? Drop a message and I'll get back to you soon.
+          </p>
+
+          <div class="contact-direct">
+            <p class="contact-direct-label">Direct Email</p>
+            <div class="email-copy-row">
+              <a href="mailto:hello@example.com" class="contact-email">hello@example.com</a>
+              <button type="button" class="copy-email-btn" data-email="hello@example.com">
+                Copy
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-field">
+            <label for="name">Your Name</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              required
+              autocomplete="name"
+              placeholder="Maya Lin"
+              data-error="name-error"
+            >
+            <div id="name-error" class="error-msg">
+              <span role="img" aria-label="Error">!</span> Please enter your name.
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="email">Email Address</label>
+            <span id="email-hint" class="field-hint">Format: you@example.com</span>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              required
+              autocomplete="email"
+              placeholder="maya@example.com"
+              aria-describedby="email-hint"
+              data-error="email-error"
+            >
+            <div id="email-error" class="error-msg">
+              <span role="img" aria-label="Error">!</span> Enter an email address in the format you@example.com.
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="topic">Topic</label>
+            <select id="topic" name="topic">
+              <option value="collaboration">Project Collaboration</option>
+              <option value="internship">Internship / Job Opportunity</option>
+              <option value="freelance">Freelance Web Design</option>
+              <option value="hello">Just Saying Hello</option>
+            </select>
+          </div>
+
+          <div class="form-field">
+            <label for="message">Message</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="4"
+              required
+              minlength="10"
+              placeholder="Tell me a little about what you're building..."
+              data-error="message-error"
+            ></textarea>
+            <div id="message-error" class="error-msg">
+              <span role="img" aria-label="Error">!</span> Please write at least 10 characters so I know how to help.
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-coral btn-full">
+            Send Message
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- 7. FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark" aria-hidden="true">SJ</span>
+        <span>Sebin John &mdash; Computer Science &amp; Creative Web</span>
+      </div>
+
+      <div class="footer-links">
+        <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://dribbble.com/" target="_blank" rel="noopener">Dribbble</a>
+        <a href="#top" class="back-to-top">Back to top &uarr;</a>
+      </div>
+
+      <p class="footer-copy">&copy; <span id="year">2026</span> Sebin John. Crafted with HTML5, CSS3 &amp; Vanilla JS.</p>
+    </div>
+  </footer>
+
+  <!-- Project Case Study Modal -->
+  <dialog class="project-dialog" id="project-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-card">
+      <button type="button" class="dialog-close" aria-label="Close project details">&times;</button>
+      <span class="dialog-tag" id="dialog-tag">Case Study</span>
+      <h3 id="dialog-title" class="dialog-title">Project Title</h3>
+      <p id="dialog-summary" class="dialog-summary"></p>
+      <div class="dialog-highlights">
+        <h4>Key Highlights</h4>
+        <ul id="dialog-list"></ul>
+      </div>
+      <div class="dialog-footer">
+        <a id="dialog-repo" href="https://github.com/" target="_blank" rel="noopener" class="btn btn-primary">View Repository</a>
+        <button type="button" class="btn btn-secondary dialog-close-btn">Close</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

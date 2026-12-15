@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sebin John — Curriculum Vitae</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ivory: #FCF9FA;
+      --forest: #3B1D5E;
+      --orange: #C92A3E;
+      --charcoal: #1E1824;
+      --muted: #52475E;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 2rem 1rem;
+      background: var(--ivory);
+      color: var(--charcoal);
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      line-height: 1.6;
+    }
+    .sheet {
+      max-width: 820px;
+      margin: 0 auto;
+      background: #FFFFFF;
+      padding: 2.5rem 3rem;
+      border-radius: 18px;
+      border: 1px solid rgba(31, 36, 33, 0.12);
+    }
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      border-bottom: 2px solid var(--forest);
+      padding-bottom: 1.25rem;
+      margin-bottom: 1.75rem;
+    }
+    h1 {
+      font-family: 'Fraunces', Georgia, serif;
+      margin: 0;
+      font-size: 2rem;
+      color: var(--forest);
+    }
+    .subtitle { margin: 0.25rem 0 0; color: var(--orange); font-weight: 600; }
+    .print-btn {
+      padding: 0.6rem 1.2rem;
+      border-radius: 999px;
+      border: none;
+      background: var(--forest);
+      color: var(--ivory);
+      font-weight: 600;
+      cursor: pointer;
+    }
+    h2 {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 1.25rem;
+      color: var(--forest);
+      margin: 1.5rem 0 0.6rem;
+    }
+    p, li { color: var(--muted); font-size: 0.95rem; }
+    ul { padding-left: 1.2rem; }
+    @media print {
+      body { background: #FFFFFF; padding: 0; }
+      .sheet { border: none; padding: 0; }
+      .print-btn { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <main class="sheet">
+    <div class="top-bar">
+      <div>
+        <h1>Sebin John</h1>
+        <p class="subtitle">21-year-old Computer Science Student | Developer | Creative Thinker</p>
+      </div>
+      <button type="button" class="print-btn" onclick="window.print()">Print / Save as PDF</button>
+    </div>
+
+    <section>
+      <h2>Education</h2>
+      <p><strong>B.S. in Computer Science</strong> — University / Institute of Technology (2023 – Present)</p>
+      <p>Dean's List &amp; Merit Scholarship Recipient. Focus on Software Engineering, HCI, and Web Systems.</p>
+    </section>
+
+    <section>
+      <h2>Selected Projects</h2>
+      <ul>
+        <li><strong>HealthSphere</strong> — Health &amp; Fitness Tracking Website featuring activity rings, heart-rate visuals, and nutrition insights.</li>
+        <li><strong>Smart Vehicle Care Assistant</strong> — Proactive vehicle maintenance and diagnostics web companion.</li>
+        <li><strong>Personal Portfolio Website</strong> — Editorial-inspired portfolio crafted in HTML5, CSS3, and Vanilla JavaScript.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Technical Skills</h2>
+      <p>JavaScript (ES6+), Python, Java, HTML5, CSS3, Semantic Accessibility, Git, SQL, UI/UX Prototyping.</p>
+    </section>
+  </main>
+</body>
+</html>
