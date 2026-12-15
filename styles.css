@@ -1,8 +1,8 @@
 /* ==========================================================================
-   DESIGN TOKENS — Warm Cream, Forest Green, Burnt Orange, Lavender & Pastel Yellow
+   DESIGN TOKENS — Dynamic Theme System (Noir Red & Editorial Cream)
    ========================================================================== */
 :root {
-  /* Core Palette */
+  /* Warm Cream Editorial Palette (Secondary Toggle Theme) */
   --ivory: #FAF6EF;
   --cream: #F3ECE0;
   --forest: #1B4332;
@@ -16,6 +16,14 @@
   --charcoal: #1F2421;
   --charcoal-muted: #4A524D;
 
+  --header-bg: rgba(250, 246, 239, 0.92);
+  --input-bg: #FFFFFF;
+  --pill-bg: rgba(250, 246, 239, 0.85);
+  --contact-bg: #1B4332;
+  --contact-ink: #FAF6EF;
+  --btn-ink: #FAF6EF;
+  --footer-bg: #1F2421;
+
   /* Borders & Shadows */
   --border-subtle: rgba(31, 36, 33, 0.12);
   --border-strong: rgba(27, 67, 50, 0.24);
@@ -23,8 +31,8 @@
   --shadow-card: 0 18px 42px rgba(31, 36, 33, 0.07);
 
   /* Typography */
-  --font-display: 'Fraunces', Georgia, serif;
-  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-display: 'Syne', sans-serif;
+  --font-sans: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
 
   /* Spacing & Radii */
@@ -36,6 +44,35 @@
 
   /* Transitions */
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Black & Red Dynamic Theme */
+[data-theme="noir-red"] {
+  --ivory: #0D0D0F;
+  --cream: #16161A;
+  --forest: #E63946;          /* Primary Crimson Red */
+  --forest-mid: #C82333;      /* Deeper Crimson hover */
+  --burnt-orange: #FF5A5F;    /* Coral-Red accent */
+  --coral: #FF758F;           /* Soft Scarlet highlight */
+  --coral-soft: #291317;      /* Dark Crimson-tinted card */
+  --lavender: #1A161E;        /* Deep Charcoal-Plum section */
+  --lavender-deep: #E63946;   /* Crimson accent */
+  --yellow: #221417;          /* Dark Velvet-Red section */
+  --charcoal: #F7F4F3;        /* Warm White primary ink */
+  --charcoal-muted: #B8B0B2;  /* Muted Ash ink */
+
+  --header-bg: rgba(13, 13, 15, 0.92);
+  --input-bg: #111114;
+  --pill-bg: rgba(255, 255, 255, 0.07);
+  --contact-bg: #1A0B0E;
+  --contact-ink: #F7F4F3;
+  --btn-ink: #FFFFFF;
+  --footer-bg: #080809;
+
+  --border-subtle: rgba(255, 255, 255, 0.11);
+  --border-strong: rgba(230, 57, 70, 0.38);
+  --shadow-soft: 0 12px 32px rgba(0, 0, 0, 0.45);
+  --shadow-card: 0 18px 44px rgba(0, 0, 0, 0.55);
 }
 
 /* ==========================================================================
@@ -66,6 +103,7 @@ body {
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
   overflow-x: clip;
+  transition: background-color 0.35s ease, color 0.35s ease;
 }
 
 img {
@@ -138,9 +176,10 @@ textarea {
   position: sticky;
   top: 0;
   z-index: 100;
-  background-color: rgba(250, 246, 239, 0.92);
+  background-color: var(--header-bg);
   border-bottom: 1px solid var(--border-subtle);
   backdrop-filter: blur(8px);
+  transition: background-color 0.35s ease, border-color 0.35s ease;
 }
 
 .header-inner {
@@ -166,7 +205,7 @@ textarea {
   height: 2.35rem;
   border-radius: 12px;
   background-color: var(--forest);
-  color: var(--ivory);
+  color: var(--btn-ink);
   font-family: var(--font-display);
   font-size: 0.95rem;
   font-weight: 700;
@@ -209,14 +248,41 @@ textarea {
 
 .nav-cta {
   background-color: var(--forest);
-  color: var(--ivory);
+  color: var(--btn-ink);
   font-weight: 600;
   margin-left: 0.35rem;
 }
 
 .nav-cta:hover {
   background-color: var(--burnt-orange);
-  color: var(--ivory);
+  color: var(--btn-ink);
+}
+
+.theme-toggle-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.48rem 0.9rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-strong);
+  background-color: var(--cream);
+  color: var(--charcoal);
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s var(--ease-out);
+}
+
+.theme-toggle-btn:hover {
+  border-color: var(--forest);
+  transform: translateY(-1px);
+}
+
+.theme-dot {
+  width: 0.65rem;
+  height: 0.65rem;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--forest) 50%, var(--charcoal) 50%);
 }
 
 .nav-toggle {
@@ -270,7 +336,7 @@ textarea {
 
 .btn-primary {
   background-color: var(--forest);
-  color: var(--ivory);
+  color: var(--btn-ink);
   box-shadow: 0 8px 20px rgba(27, 67, 50, 0.18);
 }
 
@@ -372,10 +438,10 @@ textarea {
   margin: 0 0 1.4rem;
   border-radius: var(--radius-pill);
   background-color: var(--yellow);
-  color: var(--forest);
+  color: var(--charcoal);
   font-size: 0.84rem;
   font-weight: 600;
-  border: 1px solid rgba(27, 67, 50, 0.12);
+  border: 1px solid var(--border-strong);
 }
 
 .eyebrow-dot {
@@ -739,7 +805,7 @@ textarea {
 
 .filter-pill.is-active {
   background-color: var(--forest);
-  color: var(--ivory);
+  color: var(--btn-ink);
   border-color: var(--forest);
 }
 
@@ -949,7 +1015,7 @@ textarea {
 .tech-list li {
   padding: 0.28rem 0.7rem;
   border-radius: var(--radius-pill);
-  background-color: rgba(250, 246, 239, 0.85);
+  background-color: var(--pill-bg);
   border: 1px solid var(--border-subtle);
   font-size: 0.78rem;
   font-weight: 600;
@@ -1117,7 +1183,7 @@ textarea {
   font-weight: 600;
   padding: 0.22rem 0.65rem;
   border-radius: var(--radius-pill);
-  background-color: rgba(250, 246, 239, 0.85);
+  background-color: var(--pill-bg);
   color: var(--burnt-orange);
   margin-bottom: 0.75rem;
 }
@@ -1145,25 +1211,25 @@ textarea {
 .cert-coral { background-color: var(--coral-soft); }
 .cert-green {
   background-color: var(--forest);
-  color: var(--ivory);
+  color: var(--btn-ink);
 }
 .cert-green .cert-year {
-  background-color: rgba(250, 246, 239, 0.16);
-  color: var(--yellow);
+  background-color: rgba(255, 255, 255, 0.16);
+  color: var(--btn-ink);
 }
 .cert-green .cert-issuer {
-  color: var(--yellow);
+  color: var(--btn-ink);
 }
 .cert-green p:last-child {
-  color: rgba(250, 246, 239, 0.86);
+  color: rgba(255, 255, 255, 0.9);
 }
 
 /* ==========================================================================
    6. CONTACT SECTION (Contrasting Deep Forest Green)
    ========================================================================== */
 .section-forest {
-  background-color: var(--forest);
-  color: var(--ivory);
+  background-color: var(--contact-bg);
+  color: var(--contact-ink);
 }
 
 .contact-grid {
@@ -1178,16 +1244,17 @@ textarea {
   font-size: clamp(2.2rem, 4.2vw, 3.4rem);
   line-height: 1.08;
   margin: 0 0 1.2rem;
-  color: var(--ivory);
+  color: var(--contact-ink);
 }
 
 .contact-title em {
-  color: var(--yellow);
+  color: var(--burnt-orange);
   font-style: italic;
 }
 
 .contact-copy {
-  color: rgba(250, 246, 239, 0.85);
+  color: var(--contact-ink);
+  opacity: 0.85;
   max-width: 44ch;
   margin: 0 0 2rem;
 }
@@ -1211,7 +1278,7 @@ textarea {
 .contact-email {
   font-family: var(--font-display);
   font-size: 1.3rem;
-  color: var(--ivory);
+  color: var(--contact-ink);
   text-decoration: underline;
   text-underline-offset: 5px;
 }
@@ -1267,7 +1334,7 @@ textarea {
   padding: 0.78rem 0.95rem;
   border-radius: var(--radius-sm);
   border: 1.5px solid var(--border-strong);
-  background-color: #FFFFFF;
+  background-color: var(--input-bg);
   color: var(--charcoal);
   transition: border-color 0.2s ease, background-color 0.2s ease;
 }
@@ -1314,8 +1381,9 @@ textarea {
    7. FOOTER
    ========================================================================== */
 .site-footer {
-  background-color: var(--charcoal);
+  background-color: var(--footer-bg);
   color: rgba(250, 246, 239, 0.85);
+  border-top: 1px solid var(--border-subtle);
   padding-block: 2.25rem;
 }
 
@@ -1446,7 +1514,7 @@ textarea {
   border-radius: 50%;
   border: 1.5px solid var(--border-strong);
   background-color: var(--forest);
-  color: var(--ivory);
+  color: var(--btn-ink);
   font-size: 1.2rem;
   font-weight: 700;
   cursor: pointer;

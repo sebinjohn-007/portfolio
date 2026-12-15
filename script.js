@@ -1,5 +1,39 @@
 document.addEventListener('DOMContentLoaded', () => {
   /* ========================================================================
+     0. Dynamic Theme Switcher (Black & Red <-> Editorial Cream)
+     ======================================================================== */
+  const rootEl = document.documentElement;
+  const themeToggle = document.getElementById('theme-toggle');
+  const themeLabel = themeToggle?.querySelector('.theme-label');
+
+  const applyTheme = (theme) => {
+    rootEl.setAttribute('data-theme', theme);
+    if (themeLabel) {
+      themeLabel.textContent = theme === 'noir-red' ? 'Cream Mode' : 'Noir Red';
+    }
+    try {
+      localStorage.setItem('portfolio-theme', theme);
+    } catch {
+      /* Ignore storage errors in restricted contexts */
+    }
+  };
+
+  let savedTheme = 'noir-red';
+  try {
+    savedTheme = localStorage.getItem('portfolio-theme') || 'noir-red';
+  } catch {
+    savedTheme = 'noir-red';
+  }
+  applyTheme(savedTheme);
+
+  if (themeToggle) {
+    themeToggle.addEventListener('click', () => {
+      const nextTheme = rootEl.getAttribute('data-theme') === 'noir-red' ? 'cream' : 'noir-red';
+      applyTheme(nextTheme);
+    });
+  }
+
+  /* ========================================================================
      1. Mobile Navigation Toggle
      ======================================================================== */
   const navToggle = document.querySelector('.nav-toggle');
